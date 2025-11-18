@@ -1,0 +1,14 @@
+C:\Users\gusta\source\repos\PetCare1\PetCare1\bin\Debug\PetCare1.exe.config
+C:\Users\gusta\source\repos\PetCare1\PetCare1\bin\Debug\PetCare1.exe
+C:\Users\gusta\source\repos\PetCare1\PetCare1\bin\Debug\PetCare1.pdb
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.csproj.AssemblyReference.cache
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.frmAnimal.resources
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.frmCliente.resources
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.frmLogin.resources
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.frmMenuPrincipal.resources
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.Properties.Resources.resources
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.csproj.GenerateResource.cache
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.csproj.CoreCompileInputs.cache
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.exe
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.pdb
+C:\Users\gusta\source\repos\PetCare1\PetCare1\obj\Debug\PetCare1.exe.config
